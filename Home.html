@@ -25,4 +25,24 @@ p {
 h2 {
     color: blueviolet;
 }
+
+h1 {
+    color: yellow;
+    font-size: 40px;
+    text-align: center;
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from {
+        text-shadow: 0 0 5px yellow;
+        transform: scale(1);
+    }
+
+    to {
+        text-shadow: 0 0 20px orange;
+        transform: scale(1.05);
+    }
+}
+
 </style>
